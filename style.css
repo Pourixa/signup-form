@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+}
+.left {
+    font-family: "Bebas Neue";
+    font-size: 4.65vh;
+    background-image: url("imgs/circuit-board-background-1777568.jpg");
+    background-size: cover;
+    min-height: 100vh;
+    min-width: 20%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.right {
+    font-family: Roboto;
+    padding: 0.5vh;
+    background-color: #f0eded;
+    min-height: 100vh;
+    min-width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10vh;
+
+}
+
+.top {
+    margin-left: 3vh;
+}
+
+.logo {
+    margin-top: 20vh;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    color: rgb(197, 197, 197);
+    background-color: rgb(0, 0, 0,0.7);
+    position:fixed;
+    min-width: 20%;
+}
+
+.leftform , .rightform {
+    display: flex;
+    flex-direction: column;
+
+    
+}
+
+input
+{
+    margin-bottom: 2vh;
+    border-radius: 3px;
+    border-color: rgb(228, 228, 228);
+    border-style:solid;
+    min-width: 2vh;
+    min-height: 1vh;
+    padding: 1vh;
+}
+
+input:focus {
+    outline:rgb(25, 114, 223) ;
+    border-color: rgb(25, 114, 223);
+    box-shadow: rgb(161, 161, 161) 0px 2px 5px;
+}
+
+input:invalid {
+    border-color: rgb(255, 126, 126);
+}
+
+label {
+    font-size: 1rem;
+}
+
+button {
+    font-family: Roboto;
+    font-weight: bold;
+    text-shadow: black 0px 2px 10px;
+    box-shadow: #a4a4a4 0px 2px 5px;
+    margin-top: 2.5vh;
+    margin-left: 3vh;
+    background-color: #518E6D;
+    border-radius: 10px;
+    color: white;
+    min-width:20vh;
+    min-height: 5vh;
+    font-size: 2.5vh;
+    border: 0;
+}
+
+button:hover {
+    cursor:pointer;
+}
+
+.formbox{
+    gap: 10vh;
+    display: flex;
+    padding: 3vh;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(248, 248, 248);
+    box-shadow: rgb(164, 164, 164) 0px 5px 10px;
+}
+
+.inputbox{
+    display: flex;
+    gap: 20vh;
+}
+
+form > p {
+    margin-left: 3vh;
+    margin-top: 2.5vh;
+}
+
+a {
+    text-decoration: none;
+    color: #2f6533;
+}
+
+.logopng {
+    max-width:50%;
+    max-height: 50%;
+}
